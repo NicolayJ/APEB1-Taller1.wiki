@@ -1,6 +1,6 @@
-# DATOS ACADEMICOS
-## Asignatura:
-## Estudiante: Diego Nicolay Jiménez Carrión
+DATOS ACADEMICOS
+Asignatura:
+Estudiante: Diego Nicolay Jiménez Carrión
 
 1. INSTALACIÓN DEL LENGUAJE DE ALTO NIVEL: JAVA
 
