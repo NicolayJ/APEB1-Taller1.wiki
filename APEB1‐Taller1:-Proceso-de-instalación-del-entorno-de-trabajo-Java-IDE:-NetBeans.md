@@ -27,4 +27,6 @@ Terminada la instalación para poder verificar si el JDK se instaló correctamen
 
 ## 2. INSTALACIÓN DEL IDE (INTEGRATE DEVELOP ENVIROMENT)
 
+Descargamos el IDE del [repositorio de Apache Net Beans Releases](https://netbeans.apache.org/download/index.html)
+
 ## 3. PRUEBA DE FUNCIONALIDAD.
