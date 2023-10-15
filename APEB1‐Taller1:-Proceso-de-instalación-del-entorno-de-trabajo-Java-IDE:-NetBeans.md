@@ -29,4 +29,16 @@ Terminada la instalación para poder verificar si el JDK se instaló correctamen
 
 Descargamos el IDE del [repositorio de Apache Net Beans Releases](https://netbeans.apache.org/download/index.html)
 
+> se recomienda descargar la versión más actualizada debido a temas de compatibilidad, sin embargo, en esta ocasión se usará la versión 19 del IDE.
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20131324.png" width="700" height="400">
+
+Una vez escogido el archivo a descargar se inicia el proceso de instalación para ello ejecutamos el instalador.
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20163522.png" width="700" height="400">
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%201513526.png" width="700" height="400">
+
+Una vez finalizada la instalación aparecerá generalmente en el escritorio el programa para abrir el NetBeans siendo una característica de que la instalación del programa fue exitosa.
+
 ## 3. PRUEBA DE FUNCIONALIDAD.
