@@ -42,3 +42,8 @@ Una vez escogido el archivo a descargar se inicia el proceso de instalación par
 Una vez finalizada la instalación aparecerá generalmente en el escritorio el programa para abrir el NetBeans siendo una característica de que la instalación del programa fue exitosa.
 
 ## 3. PRUEBA DE FUNCIONALIDAD.
+
+Una vez instalado el JDK y el IDE puede sugerir la incógnita de: ¿Estarán instalados correctamente? 
+
+Para ello se comenzará una prueba de funcionalidad.
+
