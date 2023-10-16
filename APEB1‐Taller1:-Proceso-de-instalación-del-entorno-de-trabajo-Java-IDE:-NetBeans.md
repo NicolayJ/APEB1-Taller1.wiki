@@ -59,4 +59,4 @@ Para ello se comenzará una prueba de funcionalidad.
 
 > Generalmente el mensaje final viene de color verde señalando que en este caso la instalación fue correcta
 
-<img src="Final de prueba de finalidad](https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20170739asdaz.png" width="700" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20170739asdaz.png" width="700" height="400">
