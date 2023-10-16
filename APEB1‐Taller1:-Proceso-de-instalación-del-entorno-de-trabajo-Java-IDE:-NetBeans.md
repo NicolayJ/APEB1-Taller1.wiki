@@ -47,3 +47,16 @@ Una vez instalado el JDK y el IDE puede sugerir la incógnita de: ¿Estarán ins
 
 Para ello se comenzará una prueba de funcionalidad.
 
+* Para empezar abrimos el Apache NetBeans y abrimos un nuevo archivo
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20183637asdads.png" width="700" height="400">
+
+* Bajo el código colocamos **System.out.println(" ")** dentro de los paréntesis se coloca un mensaje a gusto
+
+* Luego con click derecho se desplazará varias opciones y seleccionamos **Run File**
+
+* Finalmente el programa analizará la instrucción mandada y lanzará un resultado que nos hará saber si la instalación del JDK fue correcta.
+
+> Generalmente el mensaje final viene de color verde señalando que en este caso la instalación fue correcta
+
+<img src="Final de prueba de finalidad](https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20170739asdaz.png" width="700" height="400">
