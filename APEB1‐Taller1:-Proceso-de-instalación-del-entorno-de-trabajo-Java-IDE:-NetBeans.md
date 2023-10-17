@@ -3,6 +3,7 @@
 **Asignatura:** _Introducción a la Programación._
 
 **Estudiante:** _Diego Nicolay Jiménez Carrión._
+***
 
 ## 1. INSTALACIÓN DEL LENGUAJE DE ALTO NIVEL: JAVA
 
@@ -18,18 +19,19 @@ Una vez descargado buscamos en nuestra carpeta de descargas el archivo y comenza
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/e63530adcec50aa771db6773a42c40499681916b/Captura%20de%20pantalla%202023-10-14%201506461.png" width="700" height="400">
 
-Terminada la instalación para poder verificar si el JDK se instaló correctamente aplicamos los siguientes pasos:
+Terminada la instalación para poder verificar si el [JDK](https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html) se instaló correctamente aplicamos los siguientes pasos:
 * con la tecla windows + r colocamos "cmd" 
 * abrimos el símbolo del sistema 
 * colocamos lo siguiente "java --version" con eso el sistema nos dirá si hay una versión de Java instalada y cual es.
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/e63530adcec50aa771db6773a42c40499681916b/Captura%20de%20pantalla%202023-10-14%201509464.png" width="700" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/e63530adcec50aa771db6773a42c40499681916b/Captura%20de%20pantalla%202023-10-14%201509464.png" width="800" height="400">
 
+****
 ## 2. INSTALACIÓN DEL IDE (INTEGRATE DEVELOP ENVIROMENT)
 
 Descargamos el IDE del [repositorio de Apache Net Beans Releases](https://netbeans.apache.org/download/index.html)
 
-> se recomienda descargar la versión más actualizada debido a temas de compatibilidad, sin embargo, en esta ocasión se usará la versión 19 del IDE.
+> se recomienda descargar la versión más actualizada debido a temas de compatibilidad, sin embargo, en esta ocasión se usará la versión 19 del [IDE](https://netbeans.apache.org/download/index.html).
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20131324.png" width="700" height="400">
 
@@ -41,9 +43,11 @@ Una vez escogido el archivo a descargar se inicia el proceso de instalación par
 
 Una vez finalizada la instalación aparecerá generalmente en el escritorio el programa para abrir el NetBeans siendo una característica de que la instalación del programa fue exitosa.
 
+****``
+
 ## 3. PRUEBA DE FUNCIONALIDAD.
 
-Una vez instalado el JDK y el IDE puede sugerir la incógnita de: ¿Estarán instalados correctamente? 
+Una vez instalado el [JDK](https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html) y el [IDE](https://netbeans.apache.org/download/index.html) puede sugerir la incógnita de: ¿Estarán instalados correctamente? 
 
 Para ello se comenzará una prueba de funcionalidad.
 
@@ -57,6 +61,6 @@ Para ello se comenzará una prueba de funcionalidad.
 
 * Finalmente el programa analizará la instrucción mandada y lanzará un resultado que nos hará saber si la instalación del JDK fue correcta.
 
-> Generalmente el mensaje final viene de color verde señalando que en este caso la instalación fue correcta
+> Generalmente el mensaje final viene de color verde señalando que en este caso la instalación fue correcta además se adjuntará el texto que hemos insertado en las comillas
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20170739asdaz.png" width="700" height="400">
