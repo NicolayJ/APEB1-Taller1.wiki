@@ -48,6 +48,8 @@ Una vez escogido el archivo a descargar se inicia el proceso de instalación par
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%201513526.png" width="800" height="400">
 
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/913078de3b7a5e9191560e424c4bb30249171a71/Carpetas%20del%20IDE.png" width="800" height="400">
+
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/5fcbbf961d179d7acd170cf3f95f5cecddf441c8/Captura%20de%20pantalla%202023-10-14%20163522.png" 
 width="400" height="300">
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/5fcbbf961d179d7acd170cf3f95f5cecddf441c8/Captura%20de%20pantalla%202023-10-14%20151543.png" 
