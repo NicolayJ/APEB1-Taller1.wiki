@@ -13,11 +13,11 @@ Descargamos el JDK del [repositorio de Oracle](https://www.oracle.com/java/techn
 
 A continuación, escogemos la versión en base a nuestro sistema operativo y seleccionamos el link que nos interese y la descargamos.
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/b0361e6353ff20353f577704feda9508604a2279/Captura%20de%20pantalla%202023-10-14%20182433asdad.png" width="700" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/b0361e6353ff20353f577704feda9508604a2279/Captura%20de%20pantalla%202023-10-14%20182433asdad.png" width="800" height="400">
 
 Una vez descargado buscamos en nuestra carpeta de descargas el archivo y comenzamos el proceso de instalación siguiendo todos los pasos sugeridos por el programa.
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/e63530adcec50aa771db6773a42c40499681916b/Captura%20de%20pantalla%202023-10-14%201506461.png" width="700" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/e63530adcec50aa771db6773a42c40499681916b/Captura%20de%20pantalla%202023-10-14%201506461.png" width="800" height="400">
 
 Terminada la instalación para poder verificar si el [JDK](https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html) se instaló correctamente aplicamos los siguientes pasos:
 * con la tecla windows + r colocamos "cmd" 
@@ -33,13 +33,13 @@ Descargamos el IDE del [repositorio de Apache Net Beans Releases](https://netbea
 
 > se recomienda descargar la versión más actualizada debido a temas de compatibilidad, sin embargo, en esta ocasión se usará la versión 19 del [IDE](https://netbeans.apache.org/download/index.html).
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20131324.png" width="700" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20131324.png" width="800" height="400">
 
 Una vez escogido el archivo a descargar se inicia el proceso de instalación para ello ejecutamos el instalador.
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20163522.png" width="700" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20163522.png" width="800" height="400">
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%201513526.png" width="700" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%201513526.png" width="800" height="400">
 
 Una vez finalizada la instalación aparecerá generalmente en el escritorio el programa para abrir el NetBeans siendo una característica de que la instalación del programa fue exitosa.
 
@@ -53,7 +53,7 @@ Para ello se comenzará una prueba de funcionalidad.
 
 * Para empezar abrimos el Apache NetBeans y abrimos un nuevo archivo
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20183637asdads.png" width="700" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20183637asdads.png" width="800" height="400">
 
 * Bajo el código colocamos **System.out.println(" ")** dentro de los paréntesis se coloca un mensaje a gusto
 
@@ -63,4 +63,4 @@ Para ello se comenzará una prueba de funcionalidad.
 
 > Generalmente el mensaje final viene de color verde señalando que en este caso la instalación fue correcta además se adjuntará el texto que hemos insertado en las comillas
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20170739asdaz.png" width="700" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20170739asdaz.png" width="800" height="400">
