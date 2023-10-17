@@ -79,6 +79,6 @@ Para ello se comenzará una prueba de funcionalidad.
 
 * Finalmente el programa analizará la instrucción mandada y lanzará un resultado que nos hará saber si la instalación del JDK fue correcta.
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%20170739asdaz.png" width="800" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/8c14f2fb9e962795cf44eeca0595d934fc6b9b74/Run%20File%20veri.png" width="800" height="400">
 
 > El mensaje final tendrá un color verde señalando que en este caso la instalación fue correcta además se adjuntará el texto que hemos insertado en las comillas.
