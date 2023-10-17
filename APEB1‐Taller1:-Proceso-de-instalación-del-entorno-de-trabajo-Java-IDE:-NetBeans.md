@@ -77,7 +77,7 @@ Para ello se comenzará una prueba de funcionalidad.
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/324a832ed80aafe021f21bc5e27664a2db6122b6/Run%20File.png" width="650" height="400">
 
-* Finalmente el programa analizará la instrucción mandada y lanzará un resultado que nos hará saber si la instalación del JDK fue correcta.
+* Finalmente el programa analizará la instrucción mandada y lanzará un resultado que nos hará saber si la instalación del [https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html](JDK) fue correcta.
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/8c14f2fb9e962795cf44eeca0595d934fc6b9b74/Run%20File%20veri.png" width="800" height="400">
 
