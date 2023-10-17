@@ -48,7 +48,12 @@ Una vez escogido el archivo a descargar se inicia el proceso de instalación par
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%201513526.png" width="800" height="400">
 
-Una vez finalizada la instalación aparecerá generalmente en el escritorio el programa para abrir el NetBeans siendo una característica de que la instalación del programa fue exitosa.
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/5fcbbf961d179d7acd170cf3f95f5cecddf441c8/Captura%20de%20pantalla%202023-10-14%20163522.png" 
+width="400" height="300">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/5fcbbf961d179d7acd170cf3f95f5cecddf441c8/Captura%20de%20pantalla%202023-10-14%20151543.png" 
+width="400" height="300">
+
+Una vez finalizada la instalación aparecerá generalmente en el escritorio el programa para abrir el [NeatBeans](https://netbeans.apache.org/download/index.html) siendo una característica de que la instalación del programa fue exitosa.
 
 ****
 
@@ -68,7 +73,7 @@ Para ello se comenzará una prueba de funcionalidad.
 
 * Luego con click derecho se desplazará varias opciones y seleccionamos **Run File**
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/324a832ed80aafe021f21bc5e27664a2db6122b6/Run%20File.png" width="700" height="300">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/324a832ed80aafe021f21bc5e27664a2db6122b6/Run%20File.png" width="650" height="400">
 
 * Finalmente el programa analizará la instrucción mandada y lanzará un resultado que nos hará saber si la instalación del JDK fue correcta.
 
