@@ -48,7 +48,7 @@ Una vez escogido el archivo a descargar se inicia el proceso de instalación par
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/96b3f95daff95d425133e999b441584363c18653/Captura%20de%20pantalla%202023-10-14%201513526.png" width="800" height="400">
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/913078de3b7a5e9191560e424c4bb30249171a71/Carpetas%20del%20IDE.png" width="800" height="400">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/913078de3b7a5e9191560e424c4bb30249171a71/Carpetas%20del%20IDE.png" width="700" height="400">
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/5fcbbf961d179d7acd170cf3f95f5cecddf441c8/Captura%20de%20pantalla%202023-10-14%20163522.png" 
 width="400" height="300">
@@ -77,7 +77,7 @@ Para ello se comenzará una prueba de funcionalidad.
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/324a832ed80aafe021f21bc5e27664a2db6122b6/Run%20File.png" width="650" height="400">
 
-* Finalmente el programa analizará la instrucción mandada y lanzará un resultado que nos hará saber si la instalación del [https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html](JDK) fue correcta.
+* Finalmente el programa analizará la instrucción mandada y lanzará un resultado que nos hará saber si la instalación del [JDK](https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html) fue correcta.
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/8c14f2fb9e962795cf44eeca0595d934fc6b9b74/Run%20File%20veri.png" width="800" height="400">
 
