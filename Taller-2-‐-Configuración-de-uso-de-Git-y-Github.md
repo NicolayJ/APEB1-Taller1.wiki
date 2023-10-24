@@ -10,17 +10,41 @@
   
   Para iniciar debemos descargar el [Git](https://git-scm.com/downloads) de su página oficial 
 
-
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/623ebfb84be961a534318f36ab703bc9474d97a2/Instalaci%C3%B3n%20Git/1.png" 
+width="400" height="300">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/623ebfb84be961a534318f36ab703bc9474d97a2/Instalaci%C3%B3n%20Git/2.png" 
+width="400" height="300">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/623ebfb84be961a534318f36ab703bc9474d97a2/Instalaci%C3%B3n%20Git/3.png" 
+width="400" height="300">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/623ebfb84be961a534318f36ab703bc9474d97a2/Instalaci%C3%B3n%20Git/4.png" 
+width="400" height="300">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/623ebfb84be961a534318f36ab703bc9474d97a2/Instalaci%C3%B3n%20Git/5.png" 
+width="400" height="300">
 
 </details>
 
 <details>
-  <summary>GIT BUSH</summary>
+  <summary>titulo</summary>
   
-  Para iniciar debemos descargar el [Git](https://git-scm.com/downloads) de su página oficial 
-
+   Contenido
+   
 </details>
 
+# **GIT BUSH**
+
+Abrimos el Git Bush
+
+<details>
+  <summary>Configuración Básica</summary>
+  
+   Para ello 
+    Configurar nombre que salen en los commits
+git config --global user.name "Nombre Usuario"
+
+Configurar Email
+git config --global user.email userName@gmail.com
+   
+</details>
 
 En base a su repositorio creado en la clase 1, ejecutar las siguientes intrucciones y documentarlas en su Wiki. Como entrega de este taller, Ud. debe agregar la URL de su repositorio, con las instrucciones aquí facilitadas.
 
