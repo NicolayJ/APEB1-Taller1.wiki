@@ -1,3 +1,27 @@
+#  **DATOS ACADEMICOS**
+***
+**Asignatura:** _Introducción a la Programación._
+
+**Estudiante:** _Diego Nicolay Jiménez Carrión._
+***
+
+<details>
+  <summary>INSTALACIÓN DEL GIT</summary>
+  
+  Para iniciar debemos descargar el [Git](https://git-scm.com/downloads) de su página oficial 
+
+
+
+</details>
+
+<details>
+  <summary>GIT BUSH</summary>
+  
+  Para iniciar debemos descargar el [Git](https://git-scm.com/downloads) de su página oficial 
+
+</details>
+
+
 En base a su repositorio creado en la clase 1, ejecutar las siguientes intrucciones y documentarlas en su Wiki. Como entrega de este taller, Ud. debe agregar la URL de su repositorio, con las instrucciones aquí facilitadas.
 
 1.    Clonar (git clone) el repositorio en sus máquinas personales; usar git-bash
