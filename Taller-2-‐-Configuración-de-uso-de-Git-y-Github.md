@@ -51,9 +51,30 @@ width="700" height="400">
 > Para poder verificar que lo que hemos hecho esta correcto ingresamos el mismo comando, pero sin el username en el caso del username, en el caso del email no ingresamos el email y así el Git nos dirá que user y email está conectado
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/6208039af3139027b16a0e862e017195646c239e/Git%20Base/9.png" 
-width="700" height="400">
+width="600" height="400">
    
 > Ahora a continuación buscamos en que carpeta estamos ubicados con el comando "pwd" y al ver que estamos en un sitio que no queremos lo que hacemos es cambiar a diferencia sitio con el comando "cd ./dirección de la carpeta donde se quiere guardar"
 
+En mi caso guardaré todo en mi disco local C en una carpeta que asigné para mis trabajos de programación una vez aclarado eso continuamos con "git clone (agregamos el link del repositorio que deseamos clonar)" logramos clonar en la carpeta asignada nuestro repositorio.
 
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Git%20Bash%20codigos/1%20Bush.png" 
+width="1000" height="600">
+
+Asi mismo en el IDE abrimos y creamos un nuevo proyecto y le llamamos proyecto01
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/1%20Net.png" 
+width="700" height="400">
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/2%20Net.png" 
+width="700" height="400">
+
+Una vez abierto el proyecto ingresamos en la consola System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/3%20Net.png" 
+width="900" height="500">
+
+y luego ejecutamos el proyecto
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/Neat%20Run%20File%20Proyecto%201.png" 
+width="900" height="300">
 
