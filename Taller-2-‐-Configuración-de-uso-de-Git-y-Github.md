@@ -6,7 +6,7 @@
 ***
 
 <details>
-  <summary>INSTALACIÓN DEL GIT</summary>
+  <summary>-----------INSTALACIÓN DEL GIT------------</summary>
   
   Para iniciar debemos descargar el [Git](https://git-scm.com/downloads) de su página oficial 
 
@@ -33,6 +33,7 @@ width="400" height="300">
 # **PROCESO DE CLONACIÓN DE MI PROYECTO DE GIT HUB HACIA MI ALMACENAMIENTO LOCAL USANDO GIT BASH**
 
 1. Una vez acada la instalación abrimos en el buscador y colocamos la palabra "Git" aparecerán 3 programas abrimos el Git Bash
+
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/6208039af3139027b16a0e862e017195646c239e/Git%20Base/3.png" 
 width="600" height="400">
 
