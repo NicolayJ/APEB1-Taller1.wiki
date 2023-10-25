@@ -94,10 +94,30 @@ Se modifica la clase de Java creada en el proyecto de Netbeans, con el siguiente
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/Proyecto%201%20modificado%20con%20mi%20nombre.png" width="900" height="500">
 
-Una vez finalizado el proyecto en el Git aplicamos los siguientes comandos "git status", "git add .", "git commit -a -m "primer commit" y "git push"
+Una vez finalizado el proyecto en el Git aplicamos los siguientes comandos "git status", "git add .", "git commit -a -m "segundo commit" y "git push"
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Git%20Bash%20codigos/4%20Bush.png" 
+width="900" height="600">
 
 > En esta circunstacia el comando "git add ." sería opcional; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Git%20Bash%20codigos/4%20Bush.png" 
-width="900" height="500">
+Abrimos el IDE y creamos un nuevo proyecto llamándolo Proyecto02, así mismo se lo guarda en la carpeta del proyecto01
+
+En la clase de Java creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente al ejecutar el programa: "Ejemplo dos básico de Java versionado a través de Git manejado desde GitHub además se usar GitHubClassroom"
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/Proyecto%202/3%20Proyecto%202%20Net.png" 
+width="900" height="600">
+
+Regresamos al git-bash (verificar que estemos dentro de la carpeta clonada)
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Git%20Bash%20codigos/3%20Bush.png" 
+width="900" height="600">
+
+Una vez finalizado el proyecto en el Git aplicamos los siguientes comandos "git status", "git add .", "git commit -a -m "tercer commit" y "git push"
+
+Y finalmente verificamos que el repositorio en su cuenta de github esté actualizado.
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Verificaci%C3%B3n%20del%20trabajo%20en%20el%20repositorio/Edge%202.png" width="900" height="100">
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Verificaci%C3%B3n%20del%20trabajo%20en%20el%20repositorio/Edge%203.png" width="900" height="200">
+
 
