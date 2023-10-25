@@ -1,1 +1,1 @@
-Welcome to the APEB1-Taller1 wiki!
+Welcome to the Talleres wiki!
