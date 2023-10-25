@@ -92,5 +92,12 @@ width="900" height="200">
 
 Se modifica la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa: Ejemplo de Java Manejado desde GitHub Versionado a través de Git Creado por <ubicar su usuario de github>, asi mismo se ejecuta 
 
-<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/Proyecto%201%20modificado%20con%20mi%20nombre.png" 
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/Proyecto%201%20modificado%20con%20mi%20nombre.png" width="900" height="500">
+
+Una vez finalizado el proyecto en el Git aplicamos los siguientes comandos "git status", "git add .", "git commit -a -m "primer commit" y "git push"
+
+> En esta circunstacia el comando "git add ." sería opcional; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Git%20Bash%20codigos/4%20Bush.png" 
 width="900" height="500">
+
