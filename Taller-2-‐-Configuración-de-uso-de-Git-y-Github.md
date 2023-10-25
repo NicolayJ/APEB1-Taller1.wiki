@@ -60,7 +60,7 @@ En mi caso guardaré todo en mi disco local C en una carpeta que asigné para mi
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Git%20Bash%20codigos/1%20Bush.png" 
 width="1000" height="600">
 
-Asi mismo en el IDE abrimos y creamos un nuevo proyecto y le llamamos proyecto01
+Asi mismo en el IDE abrimos y creamos un nuevo proyecto y le llamamos proyecto01 y la carpeta la guardamos en el lugar de la clonación.
 
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/1%20Net.png" 
 width="700" height="400">
@@ -78,3 +78,19 @@ y luego ejecutamos el proyecto
 <img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/Neat%20Run%20File%20Proyecto%201.png" 
 width="900" height="300">
 
+Una vez finalizado el proyecto en el Git aplicamos los siguientes comandos "git status", "git add .", "git commit -a -m "primer commit" y "git push"
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Git%20Bash%20codigos/2%20Bush.png" 
+width="900" height="500">
+
+> Nota a recalcar en la captura se muestra que en el git commit envés de colocar "primer commit" coloqué "Mi primer programa"
+
+A continuación, lo que se hace es verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/Verificaci%C3%B3n%20del%20trabajo%20en%20el%20repositorio/Edge%20.png" 
+width="900" height="200">
+
+Se modifica la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa: Ejemplo de Java Manejado desde GitHub Versionado a través de Git Creado por <ubicar su usuario de github>, asi mismo se ejecuta 
+
+<img src="https://github.com/NicolayJ/APEB1-Taller1/blob/a8ee0d7cc2bbea23549a82efa0837232a89c6971/Pasos%20del%20Taller%202%20de%20Programa/NetBeans/Proyecto%201%20modificado%20con%20mi%20nombre.png" 
+width="900" height="500">
